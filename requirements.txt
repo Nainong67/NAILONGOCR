@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+pillow>=10.0
+numpy>=1.24
+rapidocr-onnxruntime>=1.3.0
+# 可选：本机装有 Tesseract 时可作为备用引擎
+# pytesseract>=0.3.10
